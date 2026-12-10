@@ -1,0 +1,39 @@
+/* Add CSS styles for your web site here and use them in index.html. */
+.container{
+    text-align: center;
+}
+.bigboard{
+    display: inline-grid;
+    grid-template-columns: repeat(3,100px);
+    grid-gap: 4px;
+}
+.bigcell{
+    width: 4cap;
+    height: 4cap;
+    background-color: rgb(255, 174, 174);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    cursor: pointer;
+}
+
+.smallgrid{
+    display: grid;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 4px;
+}
+
+.cell{
+    min-width: 0;
+    min-height: 0;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    font-size: 14px;
+}
